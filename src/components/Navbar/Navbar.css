@@ -1,0 +1,15 @@
+.navbar{
+    width: 100vw;
+    padding: 1rem 1.5rem;
+    background-color: #d3d3d3;
+    color: #161616;
+    display: flex;
+    justify-content: space-between;
+}
+
+.navbar__nav-links{
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+
+}
